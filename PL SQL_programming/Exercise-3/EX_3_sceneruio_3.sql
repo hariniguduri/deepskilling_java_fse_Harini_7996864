@@ -1,5 +1,6 @@
 SET SERVEROUTPUT ON;
-CREATE OR REPLACE PROCEDURE SafeTransferFunds (
+
+CREATE OR REPLACE PROCEDURE TransferFunds (
     p_FromAccount IN NUMBER,
     p_ToAccount IN NUMBER,
     p_Amount IN NUMBER
@@ -13,7 +14,7 @@ BEGIN
     WHERE AccountID = p_FromAccount;
 
     IF v_Balance < p_Amount THEN
-        RAISE_APPLICATION_ERROR(-20001, 'Insufficient Funds');
+        RAISE_APPLICATION_ERROR(-20001, 'Insufficient Balance');
     END IF;
 
     UPDATE Accounts
@@ -26,7 +27,7 @@ BEGIN
 
     COMMIT;
 
-    DBMS_OUTPUT.PUT_LINE('Funds transferred successfully.');
+    DBMS_OUTPUT.PUT_LINE('Transfer completed successfully.');
 
 EXCEPTION
     WHEN OTHERS THEN
@@ -35,6 +36,7 @@ EXCEPTION
 END;
 /
 
-EXEC SafeTransferFunds(1,2,200);
-SELECT AccountID, Balance
-FROM Accounts;
+BEGIN
+    TransferFunds(1, 2, 200);
+END;
+/

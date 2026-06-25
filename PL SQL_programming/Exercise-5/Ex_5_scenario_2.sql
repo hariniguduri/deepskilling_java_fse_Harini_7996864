@@ -1,0 +1,31 @@
+CREATE TABLE AuditLog (
+    AuditID NUMBER GENERATED ALWAYS AS IDENTITY,
+    TransactionID NUMBER,
+    AccountID NUMBER,
+    Amount NUMBER,
+    TransactionType VARCHAR2(10),
+    LogDate DATE
+);
+
+CREATE OR REPLACE TRIGGER LogTransaction
+AFTER INSERT ON Transactions
+FOR EACH ROW
+BEGIN
+    INSERT INTO AuditLog (
+        TransactionID,
+        AccountID,
+        Amount,
+        TransactionType,
+        LogDate
+    )
+    VALUES (
+        :NEW.TransactionID,
+        :NEW.AccountID,
+        :NEW.Amount,
+        :NEW.TransactionType,
+        SYSDATE
+    );
+END;
+/
+
+INSERT INTO Transactions VALUES (11, 1, SYSDATE, 501, 'Deposit1');
