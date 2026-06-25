@@ -1,0 +1,8 @@
+angular.json → Configuration file for Angular project build settings
+package.json → Lists dependencies and scripts for the project
+tsconfig.json → TypeScript compiler configuration
+tsconfig.app.json → TypeScript config for Angular app code
+src/main.ts → Entry point of application (bootstraps Angular app)
+src/index.html → Main HTML page loaded in browser
+src/app/app.component.ts → Root component logic
+src/app/app.config.ts (or app.module.ts) → App configuration / module setup
