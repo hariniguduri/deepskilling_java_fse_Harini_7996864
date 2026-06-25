@@ -36,5 +36,7 @@ END;
 /
 
 EXEC SafeTransferFunds(1,2,200);
+
+EXEC SafeTransferFunds(1,2,5000);
 SELECT AccountID, Balance
 FROM Accounts;
