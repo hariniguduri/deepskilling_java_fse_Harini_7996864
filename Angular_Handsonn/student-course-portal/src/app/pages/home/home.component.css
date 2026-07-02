@@ -1,0 +1,46 @@
+.home-page {
+  display: grid;
+  gap: 20px;
+}
+
+.home-page h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.home-page p {
+  margin: 0;
+  color: #4b5563;
+  max-width: 680px;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.stat {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 18px;
+  background: #ffffff;
+}
+
+.stat span {
+  display: block;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+@media (max-width: 640px) {
+  .stats-row {
+    grid-template-columns: 1fr;
+  }
+}

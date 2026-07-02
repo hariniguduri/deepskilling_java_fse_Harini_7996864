@@ -1,0 +1,27 @@
+<section class="home-page">
+  <h1>{{ portalName }}</h1>
+
+  <div class="stats-row">
+    <div class="stat">
+      <span>Courses Available</span>
+      <strong>{{ coursesAvailable }}</strong>
+    </div>
+    <div class="stat">
+      <span>Enrolled</span>
+      <strong>3</strong>
+    </div>
+    <div class="stat">
+      <span>GPA</span>
+      <strong>3.8</strong>
+    </div>
+  </div>
+
+  <!-- [property] binds one-way from component to DOM; [(ngModel)] binds two-way between DOM and component. -->
+  <button [disabled]="!isPortalActive" (click)="onEnrollClick()">
+    Enroll Now
+  </button>
+  <p>{{ message }}</p>
+
+  <input [(ngModel)]="searchTerm" />
+  <p>Searching for: {{ searchTerm }}</p>
+</section>
