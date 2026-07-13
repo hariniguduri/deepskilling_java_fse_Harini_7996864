@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="6de9eedb-b7ba-4efe-83f0-8b75bef6f833" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.routes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/app.routes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/components/course-card/course-card.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/components/course-card/course-card.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/components/course-card/course-card.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/components/course-card/course-card.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/course-list/course-list.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/course-list/course-list.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/course-list/course-list.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/course-list/course-list.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/enrollment-form/enrollment-form.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/enrollment-form/enrollment-form.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/home/home.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/home/home.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/home/home.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/home/home.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/reactive-enrollment-form/reactive-enrollment-form.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/reactive-enrollment-form/reactive-enrollment-form.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/student-profile/student-profile.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/student-profile/student-profile.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/student-profile/student-profile.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../../Angular_Handsonn/student-course-portal/src/app/pages/student-profile/student-profile.component.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3GRtzTfQyPfe7lBpJjwnzCJoq71" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.AccountApplication.executor": "Run",
+    "Spring Boot.EurekaDiscoveryServerApplication.executor": "Run",
+    "Spring Boot.GreetServiceApplication.executor": "Run",
+    "Spring Boot.LoanApplication.executor": "Run",
+    "git-widget-placeholder": "Rebasing main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/harin/OneDrive/Desktop/Harini_7996864/microservices/2. Microservices with API gateway"
+  }
+}]]></component>
+  <component name="RunManager" selected="Spring Boot.ApiGatewayApplication">
+    <configuration name="AccountApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="account" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.cognizant.account.AccountApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cognizant.account.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="api-gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.cognizant.apigateway.ApiGatewayApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cognizant.apigateway.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaDiscoveryServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="eureka-discovery-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.cognizant.eurekaserver.EurekaDiscoveryServerApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cognizant.eurekaserver.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GreetServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="greet-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.cognizant.greetservice.GreetServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cognizant.greetservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoanApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="loan" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.cognizant.loan.LoanApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cognizant.loan.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ApiGatewayApplication" />
+        <item itemvalue="Spring Boot.LoanApplication" />
+        <item itemvalue="Spring Boot.AccountApplication" />
+        <item itemvalue="Spring Boot.GreetServiceApplication" />
+        <item itemvalue="Spring Boot.EurekaDiscoveryServerApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6de9eedb-b7ba-4efe-83f0-8b75bef6f833" name="Changes" comment="" />
+      <created>1783946473709</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783946473709</updated>
+    </task>
+    <servers />
+  </component>
+</project>
