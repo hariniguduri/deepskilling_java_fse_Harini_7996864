@@ -1,0 +1,25 @@
+.profile-page {
+  max-width: 700px;
+}
+
+.student-info {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+
+.student-info p {
+  margin: 6px 0;
+}
+
+.enrolled-list {
+  list-style: none;
+  padding: 0;
+}
+
+.enrolled-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}

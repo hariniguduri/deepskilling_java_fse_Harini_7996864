@@ -23,3 +23,8 @@
   display: flex;
   gap: 18px;
 }
+
+.nav-links a.active {
+  text-decoration: underline;
+  font-weight: 600;
+}

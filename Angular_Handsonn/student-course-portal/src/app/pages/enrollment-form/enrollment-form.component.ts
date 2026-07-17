@@ -1,9 +1,10 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { FormsModule, NgForm } from '@angular/forms';
 
 @Component({
   selector: 'app-enrollment-form',
-  imports: [FormsModule],
+  imports: [CommonModule, FormsModule],
   templateUrl: './enrollment-form.component.html',
   styleUrl: './enrollment-form.component.css',
 })

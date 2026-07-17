@@ -1,13 +1,15 @@
-angular.json - Angular CLI workspace configuration for project builds, serving, assets, styles, and production budgets.
-tsconfig.json - Base TypeScript compiler settings shared by the Angular app and related TypeScript configs.
-tsconfig.app.json - TypeScript configuration used specifically when compiling the browser application.
-package.json - Project metadata, npm scripts, and dependency versions required to install, serve, test, and build the app.
-src/main.ts - Application entry point that bootstraps the standalone AppComponent with appConfig.
-src/app/app.config.ts - Standalone Angular application configuration that provides router and change-detection services.
-src/app/app.component.ts - Root component class and metadata for the top-level application shell.
-src/index.html - Host HTML page that loads the Angular app into the app-root element.
+# Angular Project File Notes — Student Course Portal
 
-Generated component files - Each Angular component includes a .ts class/metadata file, .html template, .css stylesheet, and .spec.ts test file.
-Production budgets - In angular.json, the initial bundle warns at 500kB and errors at 1MB; any component style warns at 4kB and errors at 8kB.
-Budget purpose - These thresholds control when Angular warns or fails a production build because generated bundles or component CSS exceed the configured size limits.
-Build output - ng build writes files to dist/student-course-portal/browser; the main-*.js file contains the compiled application code.
+angular.json         — Workspace configuration file: defines build targets, serve options, test configuration, assets, styles, and budget thresholds for each project.
+tsconfig.json        — Root TypeScript configuration: sets compiler options (strict mode, module resolution, target ES version) shared across all tsconfigs in the workspace.
+tsconfig.app.json    — Application-specific TypeScript config that extends tsconfig.json; includes only src/main.ts and src files needed to compile the app (excludes test files).
+package.json         — NPM manifest: lists all dependencies (@angular/core, @ngrx/store, etc.), devDependencies, and npm scripts (ng serve, ng build, ng test).
+src/main.ts          — Application entry point: calls bootstrapApplication(AppComponent, appConfig) to launch the Angular standalone app.
+src/app/app.config.ts — Root application config (standalone API): registers provideRouter, provideStore (NgRx), provideEffects, and provideStoreDevtools as providers.
+src/app/app.component.ts — Root component (selector: app-root): hosts <app-header> and <router-outlet>; it is the shell that all routed page components render inside.
+src/index.html       — The single HTML page served to the browser; contains <app-root> where Angular mounts, <base href="/"> for routing, and the viewport meta tag.
+
+# angular.json — budgets configuration (architect > build > configurations > production):
+# maximumWarning: "500kB" — Angular CLI prints a WARNING in the build output if any initial bundle exceeds 500 KB.
+# maximumError: "1MB"     — Angular CLI FAILS the build (non-zero exit code) if any initial bundle exceeds 1 MB.
+# These thresholds prevent accidental shipping of oversized bundles that slow down first-load performance.

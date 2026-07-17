@@ -1,13 +1,23 @@
-<div *ngIf="isLoading">
+<div class="search-bar">
+  <input
+    type="text"
+    [(ngModel)]="searchTerm"
+    (ngModelChange)="onSearchChange()"
+    placeholder="Search courses..."
+  />
+</div>
+
+<div *ngIf="loading$ | async; else courseList">
   <p>Loading courses...</p>
 </div>
 
-<div *ngIf="!isLoading">
-  <div *ngIf="courses.length > 0; else noCourses">
+<ng-template #courseList>
+  <div *ngIf="(courses$ | async)?.length; else noCourses">
     <app-course-card
-      *ngFor="let course of courses; trackBy: trackByCourseId"
+      *ngFor="let course of courses$ | async; trackBy: trackByCourseId"
       [course]="course"
-      (enrollRequested)="onEnroll($event)"
+      (click)="goToDetail(course.id)"
+      style="cursor: pointer"
     >
     </app-course-card>
   </div>
@@ -15,6 +25,6 @@
   <ng-template #noCourses>
     <p>No courses available.</p>
   </ng-template>
-</div>
+</ng-template>
 
-<p *ngIf="selectedCourseId">Selected Course ID: {{ selectedCourseId }}</p>
+<p *ngIf="error$ | async as error">{{ error }}</p>

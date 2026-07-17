@@ -1,0 +1,38 @@
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.App h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 24px;
+}
+
+.App .post-card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.App .post-card h3 {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+.App .post-card p {
+  margin: 0;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.App hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 18px 0 0;
+}

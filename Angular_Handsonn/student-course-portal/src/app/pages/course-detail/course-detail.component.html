@@ -1,0 +1,27 @@
+<section class="course-detail" *ngIf="course; else notFound">
+  <button (click)="goBack()">&larr; Back to Courses</button>
+
+  <h2>{{ course.name }}</h2>
+
+  <table class="detail-table">
+    <tr>
+      <th>Course Code</th>
+      <td>{{ course.code }}</td>
+    </tr>
+    <tr>
+      <th>Credits</th>
+      <td>{{ course.credits }}</td>
+    </tr>
+    <tr>
+      <th>Grade Status</th>
+      <td [style.color]="course.gradeStatus === 'passed' ? 'green' : course.gradeStatus === 'failed' ? 'red' : 'gray'">
+        {{ course.gradeStatus | uppercase }}
+      </td>
+    </tr>
+  </table>
+</section>
+
+<ng-template #notFound>
+  <p class="error">{{ errorMessage || 'Course not found.' }}</p>
+  <button (click)="goBack()">Back to Courses</button>
+</ng-template>

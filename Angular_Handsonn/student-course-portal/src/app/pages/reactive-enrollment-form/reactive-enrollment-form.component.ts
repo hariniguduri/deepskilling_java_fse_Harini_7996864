@@ -1,17 +1,18 @@
+import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
 import {
-  AbstractControl,
-  FormArray,
-  FormBuilder,
-  FormControl,
-  FormGroup,
-  ReactiveFormsModule,
-  ValidationErrors,
-  Validators,
+    AbstractControl,
+    FormArray,
+    FormBuilder,
+    FormControl,
+    FormGroup,
+    ReactiveFormsModule,
+    ValidationErrors,
+    Validators,
 } from '@angular/forms';
 @Component({
   selector: 'app-reactive-enrollment-form',
-  imports: [ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule],
   templateUrl: './reactive-enrollment-form.component.html',
   styleUrl: './reactive-enrollment-form.component.css',
 })
@@ -33,7 +34,7 @@ export class ReactiveEnrollmentFormComponent implements OnInit {
       preferredSemester: ['Odd', Validators.required],
 
       agreeToTerms: [false, Validators.requiredTrue],
-      additionalCourses: this.fb.array([])
+      additionalCourses: this.fb.array([]),
     });
   }
   addCourse(): void {
@@ -43,10 +44,10 @@ export class ReactiveEnrollmentFormComponent implements OnInit {
     this.additionalCourses.removeAt(index);
   }
 
-  get additionalCourses() {
-    // Getter avoids casting FormArray inside the template.
-
-    return this.enrollForm.get('additionalCourses') as FormArray;
+  get additionalCourses(): FormArray<FormControl<string | null>> {
+    return this.enrollForm.get('additionalCourses') as FormArray<
+      FormControl<string | null>
+    >;
   }
 
   onSubmit(): void {

@@ -28,7 +28,9 @@
     <span *ngSwitchCase="'pending'" style="color: gray"> Pending </span>
   </div>
 
-  <button (click)="enroll()">Enroll</button>
+  <button (click)="enroll()">
+    {{ (enrolledIds$ | async)?.includes(course.id) ? "Unenroll" : "Enroll" }}
+  </button>
 
   <button (click)="toggleDetails()">Show Details</button>
 

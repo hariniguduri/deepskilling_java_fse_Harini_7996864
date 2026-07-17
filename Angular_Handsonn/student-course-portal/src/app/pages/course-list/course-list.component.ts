@@ -1,75 +1,68 @@
 import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { ActivatedRoute, Router } from '@angular/router';
+import { Store } from '@ngrx/store';
+import { Observable } from 'rxjs';
+import { CourseCardComponent } from '../../components/course-card/course-card.component';
+import { Course } from '../../models/course.model';
+import { loadCourses } from '../../store/course/course.actions';
 import {
-  Course,
-  CourseCardComponent,
-} from '../../components/course-card/course-card.component';
+    selectAllCourses,
+    selectCoursesError,
+    selectCoursesLoading,
+} from '../../store/course/course.selectors';
 
 @Component({
   selector: 'app-course-list',
-  imports: [CommonModule, CourseCardComponent],
+  imports: [CommonModule, CourseCardComponent, FormsModule],
   templateUrl: './course-list.component.html',
   styleUrl: './course-list.component.css',
 })
 export class CourseListComponent implements OnInit {
-  selectedCourseId?: number;
-  isLoading = true;
-  courses: Course[] = [
-    {
-      id: 1,
-      name: 'Angular Basics',
-      code: 'ANG101',
-      credits: 3,
-      gradeStatus: 'passed',
-    },
+  courses$: Observable<Course[]>;
+  loading$: Observable<boolean>;
+  error$: Observable<string | null>;
 
-    {
-      id: 2,
-      name: 'TypeScript Fundamentals',
-      code: 'TS102',
-      credits: 4,
-      gradeStatus: 'failed',
-    },
+  // Search term bound to the search input via [(ngModel)]
+  searchTerm = '';
 
-    {
-      id: 3,
-      name: 'Web Development',
-      code: 'WEB103',
-      credits: 3,
-      gradeStatus: 'pending',
-    },
-
-    {
-      id: 4,
-      name: 'Database Systems',
-      code: 'DB104',
-      credits: 4,
-      gradeStatus: 'passed',
-    },
-
-    {
-      id: 5,
-      name: 'Software Engineering',
-      code: 'SE105',
-      credits: 3,
-      gradeStatus: 'pending',
-    },
-  ];
+  constructor(
+    private readonly store: Store,
+    private readonly router: Router,
+    private readonly route: ActivatedRoute,
+  ) {
+    this.courses$ = this.store.select(selectAllCourses);
+    this.loading$ = this.store.select(selectCoursesLoading);
+    this.error$ = this.store.select(selectCoursesError);
+  }
 
   ngOnInit(): void {
-    setTimeout(() => {
-      this.isLoading = false;
-    }, 1500);
-  }
-  trackByCourseId(index: number, course: Course): number {
-    // trackBy improves performance because Angular
-    // reuses existing DOM elements instead of recreating them.
+    this.store.dispatch(loadCourses());
 
+    // Read back the search query param if the user navigated here with one.
+    const search = this.route.snapshot.queryParamMap.get('search');
+    if (search) {
+      this.searchTerm = search;
+    }
+  }
+
+  // trackBy improves *ngFor performance: Angular reuses DOM nodes for unchanged
+  // items instead of destroying and recreating the entire list on every change.
+  trackByCourseId(index: number, course: Course): number {
     return course.id;
   }
 
-  onEnroll(courseId: number): void {
-    console.log('Enrolling in course: ' + courseId);
-    this.selectedCourseId = courseId;
+  /** Navigate to the detail page for a specific course. */
+  goToDetail(courseId: number): void {
+    this.router.navigate(['courses', courseId]);
+  }
+
+  /** Update the URL query param as the user types in the search box. */
+  onSearchChange(): void {
+    this.router.navigate(['courses'], {
+      queryParams: { search: this.searchTerm || null },
+      queryParamsHandling: 'merge',
+    });
   }
 }
